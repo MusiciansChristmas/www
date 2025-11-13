@@ -4,7 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Musicians.Christmas - Your Holiday Music Destination 🎄</title>
-    <meta name="description" content="Discover the perfect Christmas music collection for your family. From classic carols to modern holiday hits.">
+    <meta name="description" content="Discover the perfect Christmas music collection for your family. From classic carols to modern holiday hits. Dashing through the snow in a one-horse open sleigh!">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E🎄%3C/text%3E%3C/svg%3E">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://musicians.christmas/">
+    <meta property="og:title" content="Musicians.Christmas - Your Holiday Music Destination">
+    <meta property="og:description" content="Discover the perfect Christmas music collection for your family. From classic carols to modern holiday hits. Dashing through the snow in a one-horse open sleigh!">
+    <meta property="og:image" content="og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://musicians.christmas/">
+    <meta name="twitter:title" content="Musicians.Christmas - Your Holiday Music Destination">
+    <meta name="twitter:description" content="Discover the perfect Christmas music collection for your family. From classic carols to modern holiday hits!">
+    <meta name="twitter:image" content="og-image.jpg">
     
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DZVLBG97GP"></script>
@@ -142,6 +161,59 @@
             font-size: 1.3rem;
             margin-bottom: 2rem;
             color: #e8e8e8;
+        }
+        
+        .caroling-section {
+            margin: 3rem auto;
+            max-width: 1200px;
+            padding: 0 2rem;
+        }
+        
+        .caroling-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .caroling-image {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 3px solid rgba(196, 30, 58, 0.3);
+        }
+        
+        .caroling-image:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(196, 30, 58, 0.4);
+        }
+        
+        .caroling-image img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .sleigh-quote {
+            text-align: center;
+            font-size: 1.4rem;
+            font-style: italic;
+            color: #c41e3a;
+            margin: 2rem 0;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            border: 2px solid rgba(196, 30, 58, 0.3);
+        }
+        
+        .sleigh-quote::before {
+            content: "🎵 ";
+        }
+        
+        .sleigh-quote::after {
+            content: " 🎵";
         }
         
         .waitlist-form {
@@ -377,6 +449,23 @@
         <section class="hero">
             <h2>🎄 Your Holiday Music Destination 🎵</h2>
             <p>Discover the perfect Christmas music collection for your family. From classic carols to modern holiday hits.</p>
+            
+            <div class="caroling-section">
+                <div class="caroling-gallery">
+                    <div class="caroling-image">
+                        <img src="caroling-1.jpg" alt="Christmas carolers singing with joy" loading="lazy">
+                    </div>
+                    <div class="caroling-image">
+                        <img src="caroling-2.jpg" alt="Family singing Christmas carols together" loading="lazy">
+                    </div>
+                    <div class="caroling-image">
+                        <img src="caroling-3.jpg" alt="Community gathering for Christmas caroling" loading="lazy">
+                    </div>
+                </div>
+                <div class="sleigh-quote">
+                    Dashing through the snow, in a one-horse open sleigh, o'er the fields we go, laughing all the way! There's nothing quite like gathering with loved ones to sing timeless Christmas carols and creating magical holiday memories together.
+                </div>
+            </div>
             
             <div class="waitlist-form">
                 <h3>🎁 Join Our Waitlist</h3>
