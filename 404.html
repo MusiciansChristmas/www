@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Musicians.Christmas</title>
+    <meta name="description" content="The page you're looking for doesn't exist.">
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DZVLBG97GP"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-DZVLBG97GP');
+        
+        gtag('event', 'page_view', {
+            page_title: '404 Error',
+            page_location: window.location.href,
+            page_path: window.location.pathname
+        });
+        
+        gtag('event', '404_error', {
+            event_category: 'error',
+            event_label: window.location.pathname,
+            page_path: window.location.pathname
+        });
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #1e3a20 0%, #0f1a10 100%);
+            color: #fff;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        @keyframes snowfall {
+            0% {
+                transform: translateY(-10vh) translateX(0);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(110vh) translateX(100px);
+                opacity: 0.3;
+            }
+        }
+        
+        .snowflake {
+            position: fixed;
+            top: -10vh;
+            color: #fff;
+            font-size: 1em;
+            opacity: 0.8;
+            pointer-events: none;
+            animation: snowfall linear infinite;
+            z-index: 1;
+        }
+        
+        @keyframes swing {
+            0%, 100% {
+                transform: rotate(-5deg);
+            }
+            50% {
+                transform: rotate(5deg);
+            }
+        }
+        
+        header {
+            background: rgba(15, 26, 16, 0.95);
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            border-bottom: 3px solid #c41e3a;
+        }
+        
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            text-decoration: none;
+        }
+        
+        .logo img {
+            height: 60px;
+            width: auto;
+        }
+        
+        .logo-text h1 {
+            color: #c41e3a;
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+        
+        .logo-text p {
+            color: #2d5f2e;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+        
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #c41e3a;
+        }
+        
+        .error-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .error-icon {
+            font-size: 8rem;
+            margin-bottom: 1rem;
+            animation: swing 2s ease-in-out infinite;
+        }
+        
+        .error-code {
+            font-size: 8rem;
+            font-weight: 700;
+            color: #c41e3a;
+            margin-bottom: 1rem;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+        }
+        
+        .error-message {
+            font-size: 2rem;
+            color: #2d5f2e;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        
+        .error-description {
+            font-size: 1.2rem;
+            color: #e8e8e8;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+        
+        .btn-home {
+            display: inline-block;
+            background: linear-gradient(135deg, #c41e3a 0%, #a01828 100%);
+            color: #fff;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .btn-home:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(196, 30, 58, 0.4);
+        }
+        
+        .suggestions {
+            margin-top: 3rem;
+            max-width: 600px;
+        }
+        
+        .suggestions h3 {
+            color: #2d5f2e;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .suggestions ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .suggestions li {
+            margin: 0.5rem 0;
+        }
+        
+        .suggestions a {
+            color: #c41e3a;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+        
+        .suggestions a:hover {
+            color: #2d5f2e;
+            text-decoration: underline;
+        }
+        
+        footer {
+            background: rgba(15, 26, 16, 0.95);
+            padding: 2rem;
+            text-align: center;
+            border-top: 3px solid #c41e3a;
+            position: relative;
+            z-index: 2;
+        }
+        
+        footer p {
+            color: #e8e8e8;
+            margin: 0.5rem 0;
+        }
+        
+        footer a {
+            color: #c41e3a;
+            text-decoration: none;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .error-code {
+                font-size: 5rem;
+            }
+            
+            .error-message {
+                font-size: 1.5rem;
+            }
+            
+            .error-icon {
+                font-size: 5rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Snowflakes -->
+    <div id="snowflakes"></div>
+    
+    <header>
+        <nav>
+            <a href="/" class="logo">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-size='60'%3E🎄%3C/text%3E%3C/svg%3E" alt="Musicians Christmas Logo">
+                <div class="logo-text">
+                    <h1>Musicians.Christmas</h1>
+                    <p>JINGLE JINGLE WINK WINK</p>
+                </div>
+            </a>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main class="error-container">
+        <div class="error-icon">🎄</div>
+        <div class="error-code">404</div>
+        <h1 class="error-message">Oops! This Page Has Gone Caroling</h1>
+        <p class="error-description">The page you're looking for seems to have wandered off to the North Pole. Don't worry, we'll help you find your way back to the holiday spirit!</p>
+        
+        <a href="/" class="btn-home">🎅 Back to Home</a>
+        
+        <div class="suggestions">
+            <h3>Where would you like to go?</h3>
+            <ul>
+                <li>🎵 <a href="/">Browse Christmas Albums</a></li>
+                <li>📧 <a href="/contact.html">Contact Us</a></li>
+                <li>📜 <a href="/terms.html">Terms of Service</a></li>
+                <li>🔒 <a href="/privacy.html">Privacy Policy</a></li>
+            </ul>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Musicians.Christmas. All rights reserved.</p>
+        <p>
+            <a href="/terms.html">Terms of Service</a> | 
+            <a href="/privacy.html">Privacy Policy</a> | 
+            <a href="/contact.html">Contact Us</a>
+        </p>
+    </footer>
+    
+    <script>
+        function createSnowflakes() {
+            const container = document.getElementById('snowflakes');
+            const snowflakeCount = 50;
+            
+            for (let i = 0; i < snowflakeCount; i++) {
+                const snowflake = document.createElement('div');
+                snowflake.className = 'snowflake';
+                snowflake.textContent = '❄';
+                snowflake.style.left = Math.random() * 100 + 'vw';
+                snowflake.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                snowflake.style.animationDelay = Math.random() * 5 + 's';
+                snowflake.style.fontSize = (Math.random() * 10 + 10) + 'px';
+                container.appendChild(snowflake);
+            }
+        }
+        
+        createSnowflakes();
+    </script>
+</body>
+</html>
